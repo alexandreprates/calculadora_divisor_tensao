@@ -9,7 +9,7 @@ Aplicacao web simples para calcular a tensao de saida de um divisor de tensao e 
 - Permite trocar rapidamente os valores de R1 e R2.
 
 ## Como usar
-1. Abra o arquivo `index.html` no navegador.
+1. Acesse a página [aqui](https://alexandreprates.github.io/calculadora_divisor_tensao/)
 2. Informe:
    - `Vin` em volts.
    - `R1` e `R2` em ohms (ex.: `4700`, `4.7k`, `1M`).
