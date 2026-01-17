@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculadora de Divisor de Tensão</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Calculadora de Divisor de Tensão</h1>
+    <form id="voltage-form">
+      <label for="vin">Tensão de entrada (V):</label>
+      <input type="number" id="vin" step="any" required />
+
+      <label for="r1">Resistor R1 (Ω):</label>
+      <input type="text" id="r1" placeholder="Ex: 4.7k" required />
+
+      <label for="r2">Resistor R2 (Ω):</label>
+      <input type="text" id="r2" placeholder="Ex: 1M" required />
+
+      <div class="form-buttons">
+        <button type="submit">Calcular</button>
+        <button type="button" id="swap-btn">Trocar R1 ↔ R2</button>
+      </div>
+    </form>
+
+    <div id="result"></div>
+
+    <svg id="svg-circuito" width="300" height="300" viewBox="0 0 300 300" style="margin: 20px auto; display: block;">
+      <text x="30" y="30" fill="purple" font-size="14" font-weight="bold">Vin</text>
+      <line x1="50" y1="50" x2="50" y2="80" stroke="black" stroke-width="2" />
+      <rect x="40" y="80" width="20" height="40" fill="#f0f0f0" stroke="black"/>
+      <text id="r1-label" x="70" y="105" fill="blue" font-size="14">R1</text>
+      <rect x="40" y="140" width="20" height="40" fill="#f0f0f0" stroke="black"/>
+      <text id="r2-label" x="70" y="165" fill="darkorange" font-size="14">R2</text>
+      <line x1="50" y1="120" x2="50" y2="140" stroke="black" stroke-width="2"/>
+      <line x1="50" y1="180" x2="50" y2="210" stroke="black" stroke-width="2"/>
+      <line x1="50" y1="120" x2="100" y2="120" stroke="black" stroke-width="2"/>
+      <line x1="100" y1="120" x2="100" y2="130" stroke="black" stroke-width="2"/>
+      <line x1="100" y1="130" x2="50" y2="130" stroke="black" stroke-dasharray="4 2"/>
+      <line x1="45" y1="210" x2="55" y2="210" stroke="black" stroke-width="2"/>
+      <line x1="43" y1="215" x2="57" y2="215" stroke="black" stroke-width="2"/>
+      <line x1="41" y1="220" x2="59" y2="220" stroke="black" stroke-width="2"/>
+      <text id="vout-label" x="110" y="125" fill="red" font-size="14" font-weight="bold">Vout</text>
+    </svg>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

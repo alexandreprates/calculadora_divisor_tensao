@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background-color: #2980b9;
+}
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+  text-align: center;
+}
+.resistor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px auto;
+  width: 160px;
+  height: 30px;
+  background-color: #f5deb3;
+  border-radius: 15px;
+  position: relative;
+  border: 2px solid #aaa;
+}
+.faixa {
+  width: 10px;
+  height: 100%;
+  margin: 0 3px;
+  border-radius: 2px;
+}
+.faixa-preto { background: black; }
+.faixa-marrom { background: #8B4513; }
+.faixa-vermelho { background: red; }
+.faixa-laranja { background: orange; }
+.faixa-amarelo { background: yellow; }
+.faixa-verde { background: green; }
+.faixa-azul { background: blue; }
+.faixa-violeta { background: indigo; }
+.faixa-cinza { background: gray; }
+.faixa-branco { background: white; }
+.faixa-dourado { background: goldenrod; }
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.form-buttons button {
+  flex: 1;
+}
